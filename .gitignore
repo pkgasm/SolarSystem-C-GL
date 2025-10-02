@@ -1,0 +1,12 @@
+# Archivos compilados y de enlazado
+*.o
+*.exe
+*.obj
+*.dll
+
+# Archivos de proyecto de Code::Blocks
+*.cbp
+*.layout
+
+# Archivos de guardado del usuario
+/saves/
